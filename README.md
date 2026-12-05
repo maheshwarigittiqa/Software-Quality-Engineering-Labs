@@ -143,17 +143,6 @@ Software-Quality-Engineering-Labs/
 - Visual Studio Code
 - Git and GitHub
 
-## Submission Guidelines
-
-Each lab contains separate task folders to maintain organized practical work.
-
-The repository includes:
-
-- Python source code files for all assigned exercises.
-- Relevant execution screenshots.
-- Console outputs and test results.
-- Separate folders for each lab and task.
-
 ## Conclusion
 
 Through these practical labs, I am learning the fundamentals of web browser automation using Python and Selenium WebDriver. These exercises help me understand browser navigation, element identification, and interaction with web form elements.
