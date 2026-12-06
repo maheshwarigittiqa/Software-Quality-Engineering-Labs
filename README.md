@@ -147,6 +147,260 @@ Software-Quality-Engineering-Labs/
 
 Through these practical labs, I am learning the fundamentals of web browser automation using Python and Selenium WebDriver. These exercises help me understand browser navigation, element identification, and interaction with web form elements.
 
+## LAB 04 – Handling Alerts & Pop-ups
+---
+
+### 1. Objective
+
+The objective of this lab is to learn how to handle JavaScript alert boxes, confirmation dialogs, and prompt dialogs using Selenium WebDriver in Python.
+
+### 2. Tools & Technologies
+
+- Python
+- Selenium WebDriver
+- Google Chrome
+- Visual Studio Code
+- DemoQA Alerts Website
+
+### 3. Introduction
+
+JavaScript alerts are popup dialog boxes that appear on a webpage. Selenium provides an Alert interface to interact with these dialogs.
+
+There are three main types of JavaScript dialogs:
+
+1. **Simple Alert:** Displays a message with an OK button.
+2. **Confirm Dialog:** Displays a message with OK and Cancel buttons.
+3. **Prompt Dialog:** Displays a message with a text input field.
+
+### 4. Lab Exercises
+
+#### Exercise 01 – Simple Alert
+
+**Objective:** To handle a simple JavaScript alert, read its message, and accept it.
+
+**Steps Performed:**
+
+1. Opened the DemoQA Alerts webpage.
+2. Clicked the Simple Alert button.
+3. Waited for the alert to appear.
+4. Switched to the alert using `driver.switch_to.alert`.
+5. Retrieved the alert message using `alert.text`.
+6. Accepted the alert using `alert.accept()`.
+
+**Expected Output:**
+```text
+Alert Text: You clicked a button
+Alert accepted successfully.
+```
+
+#### Exercise 02 – Confirm Dialog
+
+**Objective:** To handle a confirmation dialog and capture the result displayed on the webpage.
+
+**Steps Performed:**
+
+1. Opened the DemoQA Alerts webpage.
+2. Clicked the Confirm Dialog button.
+3. Waited for the confirmation dialog.
+4. Retrieved the confirmation message.
+5. Dismissed the dialog using `confirm.dismiss()`.
+6. Captured the result text displayed on the webpage.
+
+**Expected Output:**
+```text
+Confirm Text: Do you confirm action?
+Confirm Result: You selected Cancel
+```
+
+#### Exercise 03 – Prompt Dialog
+
+**Objective:** To enter a name into a prompt dialog and verify the response displayed on the webpage.
+
+**Steps Performed:**
+
+1. Opened the DemoQA Alerts webpage.
+2. Clicked the Prompt Dialog button.
+3. Waited for the prompt dialog.
+4. Retrieved the prompt message.
+5. Entered the student name using `prompt.send_keys()`.
+6. Accepted the prompt using `prompt.accept()`.
+7. Verified the response displayed on the webpage.
+
+**Expected Output:**
+```text
+Prompt Text: Please enter your name
+Prompt Response: You entered Gittiqa Kumari
+```
+
+### 5. Important Selenium Methods
+
+| Method | Description |
+|---|---|
+| `driver.switch_to.alert` | Switches to the JavaScript alert |
+| `alert.text` | Reads the alert message |
+| `alert.accept()` | Clicks the OK button |
+| `alert.dismiss()` | Clicks the Cancel button |
+| `alert.send_keys()` | Enters text into a prompt |
+| `EC.alert_is_present()` | Waits until an alert appears |
+
+### 6. Project Structure
+
+```text
+Lab_04/
+│
+├── exercise1.py
+├── exercise2.py
+├── exercise3.py
+└── README.md
+```
+
+### 7. Run each exercise separately:
+
+**Exercise 01:**
+```bash
+python exercise1.py
+```
+
+**Exercise 02:**
+```bash
+python exercise2.py
+```
+
+**Exercise 03:**
+```bash
+python exercise3.py
+```
+
+### 8. Conclusion
+
+In this lab, I learned how to handle JavaScript alerts, confirmation dialogs, and prompt dialogs using Selenium WebDriver in Python.
+
+I also learned how to read alert messages, accept and dismiss dialogs, enter text into prompt boxes, and verify the results displayed on a webpage.
+
+This practical helped me understand how Selenium interacts with JavaScript popup dialogs during software testing.
+
+---
+
+# SOFTWARE QUALITY ENGINEERING
+## LAB 05 – Waiting Mechanisms (Basic)
+---
+
+### 1. Objective
+
+The objective of this lab is to understand and implement Implicit Wait and Explicit Wait in Selenium WebDriver to handle dynamic web elements.
+
+### 2. Tools & Technologies
+
+- Python
+- Selenium WebDriver
+- Google Chrome
+- Visual Studio Code
+- WebDriverWait
+- DemoQA Website
+
+### 3. Introduction
+
+Modern websites contain dynamic elements that may take some time to load or become available.
+
+Selenium provides waiting mechanisms to handle these situations.
+
+There are different types of waits:
+
+1. **Implicit Wait:** Provides a global waiting time when locating elements.
+2. **Explicit Wait:** Waits until a specific condition becomes true.
+3. **Fluent Wait:** Provides advanced waiting with configurable polling intervals.
+
+### 4. Lab Exercises
+
+#### Exercise 01 – Implicit Wait
+
+**Objective:** To apply a 10-second implicit wait and locate a dynamically available button.
+
+**Steps Performed:**
+
+1. Opened the DemoQA Dynamic Properties webpage.
+2. Applied a 10-second implicit wait.
+3. Located the button using its ID.
+4. Retrieved and printed the button text.
+
+**Expected Output:**
+
+```text
+Button Text: Will enable 5 seconds
+```
+
+#### Exercise 02 – Explicit Wait
+
+**Objective:** To use WebDriverWait and Expected Conditions to interact with dynamic elements.
+
+**Steps Performed:**
+
+1. Opened the DemoQA Dynamic Properties webpage.
+2. Created an explicit wait of 15 seconds.
+3. Waited until the button became clickable.
+4. Clicked the button.
+5. Waited until the color change element became visible.
+6. Printed the element text.
+
+**Expected Output:**
+
+```text
+Button clicked after it became clickable.
+Color change element visible: This text has random color
+```
+
+### 5. Common Expected Conditions
+
+| Expected Condition | Purpose |
+|---|---|
+| element_to_be_clickable | Waits until an element is visible and enabled. |
+| visibility_of_element_located | Waits until an element is visible. |
+| presence_of_element_located | Waits until an element exists in the DOM. |
+| text_to_be_present_in_element | Waits until specific text appears. |
+| alert_is_present | Waits until a JavaScript alert appears. |
+
+### 6. Difference Between Implicit and Explicit Wait
+
+| Implicit Wait | Explicit Wait |
+|---|---|
+| Applies globally. | Applies to a specific condition. |
+| Uses implicitly_wait(). | Uses WebDriverWait(). |
+| Mainly waits for element location. | Waits for conditions like visibility and clickability. |
+| Simple to implement. | More precise and flexible. |
+
+### 7. Project Structure
+
+```text
+Lab_05/
+│
+├── exercise1.py
+├── exercise2.py
+├── README.md
+│
+└── output/
+    ├── exercise1_output.png
+    └── exercise2_output.png
+```
+**Exercise 01:**
+
+```bash
+python exercise1.py
+```
+
+**Exercise 02:**
+
+```bash
+python exercise2.py
+```
+
+### 9. Conclusion
+
+In this lab, I learned how to use implicit and explicit waits in Selenium WebDriver.
+
+I also learned how to locate dynamic elements, wait until buttons become clickable, and check element visibility using Expected Conditions.
+
+This practical helped me understand how waiting mechanisms improve the reliability of automated web testing.
+
 ---
 
 **Submitted By:** Gittiqa Kumari  
