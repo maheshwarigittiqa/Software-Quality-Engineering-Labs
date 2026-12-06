@@ -280,8 +280,6 @@ I also learned how to read alert messages, accept and dismiss dialogs, enter tex
 This practical helped me understand how Selenium interacts with JavaScript popup dialogs during software testing.
 
 ---
-
-# SOFTWARE QUALITY ENGINEERING
 ## LAB 05 – Waiting Mechanisms (Basic)
 ---
 
