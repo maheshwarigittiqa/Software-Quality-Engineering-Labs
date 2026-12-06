@@ -401,6 +401,140 @@ This practical helped me understand how waiting mechanisms improve the reliabili
 
 ---
 
+
+## LAB 06 – Taking Screenshots
+
+---
+
+### 1. Objective
+
+The objective of this lab is to learn how to capture browser screenshots and individual element screenshots using Selenium WebDriver. It also covers capturing screenshots automatically when a test fails.
+
+### 2. Tools & Technologies
+
+- Python
+- Selenium WebDriver
+- Google Chrome
+- Visual Studio Code
+- Python unittest
+- DateTime Module
+
+### 3. Introduction
+
+Screenshots are useful in software testing because they provide visual evidence of test results and help identify errors during automation.
+
+Selenium provides different methods to capture screenshots.
+
+### 4. Lab Exercises
+
+#### Exercise 01 – Browser Screenshot
+
+**Objective:** To capture screenshots of different websites using Selenium WebDriver.
+
+**Websites Used:**
+1. Wikipedia
+2. Google
+3. Python Official Website
+
+**Steps Performed:**
+
+1. Opened three different websites using Selenium.
+2. Maximized the browser window.
+3. Waited for the webpages to load.
+4. Captured browser screenshots using `save_screenshot()`.
+5. Retrieved screenshot data using Base64 and PNG methods.
+
+**Output Files:**
+- wikipedia_screenshot.png
+- google_screenshot.png
+- python_screenshot.png
+
+#### Exercise 02 – Element Screenshot
+
+**Objective:** To capture only the header section of a webpage.
+
+**Steps Performed:**
+
+1. Opened the Python official website.
+2. Maximized the browser window.
+3. Located the header element.
+4. Waited until the header became visible.
+5. Captured the header using `element.screenshot()`.
+
+**Output File:**
+- header_screenshot.png
+
+#### Exercise 03 – Screenshot on Test Failure
+
+**Objective:** To automatically capture a timestamped screenshot whenever a unittest fails.
+
+**Steps Performed:**
+
+1. Created a unittest test case.
+2. Opened Google using Selenium.
+3. Checked the webpage title using an assertion.
+4. Checked whether the test failed.
+5. Generated a timestamped filename.
+6. Saved the browser screenshot when a failure occurred.
+
+**Output File:**
+- failure_timestamp.png
+
+### 5. Important Selenium Screenshot Methods
+
+| Method | Description |
+|---|---|
+| `driver.save_screenshot()` | Saves the browser screenshot. |
+| `driver.get_screenshot_as_base64()` | Returns screenshot data as Base64. |
+| `driver.get_screenshot_as_png()` | Returns screenshot data as PNG bytes. |
+| `element.screenshot()` | Captures a specific element. |
+
+### 6. Project Structure
+
+```text
+Lab_06/
+│
+├── exercise1.py
+├── exercise2.py
+├── exercise3.py
+├── README.md
+│
+└── output/
+    ├── wikipedia_screenshot.png
+    ├── google_screenshot.png
+    ├── python_screenshot.png
+    ├── header_screenshot.png
+    └── failure_timestamp.png
+```
+
+### 7. How to Run the Program
+
+**Exercise 01:**
+```bash
+python exercise1.py
+```
+
+**Exercise 02:**
+```bash
+python exercise2.py
+```
+
+**Exercise 03:**
+```bash
+python exercise3.py
+```
+
+### 8. Conclusion
+
+In this lab, I learned how to capture browser screenshots and individual webpage elements using Selenium WebDriver.
+
+I also learned how to retrieve screenshot data in Base64 and PNG formats and automatically save screenshots when a test fails using Python unittest.
+
+This practical helped me understand the importance of screenshots in software testing, debugging, and test evidence.
+
+---
+
+
 **Submitted By:** Gittiqa Kumari  
 **Student ID:** CSC-23F-022  
 **Course:** Software Quality Engineering (SQE)  
